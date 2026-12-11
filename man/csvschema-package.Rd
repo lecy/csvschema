@@ -9,8 +9,7 @@
 csvschema writes and reads CSV files that carry their own schema inside
 ordinary data columns, so the file opens as a plain CSV in every tool and the
 schema survives sorting, filtering, row loss, encoding changes, and
-spreadsheet round-trips. The name is the joke: the file looks schemaless and
-is not.
+spreadsheet round-trips.
 }
 \details{
 The package does four things:

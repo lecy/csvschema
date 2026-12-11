@@ -36,8 +36,7 @@ First release. Built bottom-up from the design brief.
 
 ## Design notes and known limits
 
-* The package name is `csvschema` and the API prefix is `cs_` (the brief used
-  the working name `schemaless` / `sl_`).
+* The package name is `csvschema` and the API prefix is `cs_`.
 * The rotating stripe guarantees recovery from a `head()`/prefix, from any
   window of at least `2P - 1` consecutive rows, from full-file reads, and from
   the systematic every-`P`-th-row sample. A single period-`P` stripe cannot
